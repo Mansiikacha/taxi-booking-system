@@ -1,0 +1,10 @@
+## Taxi Booking System
+A web app for booking taxis built with PHP, MySQL, HTML, CSS, JS, Bootstrap.
+
+## Features
+- User registration & login
+- Browse available fleet
+- Book & manage trips
+
+## Technologies Used
+PHP | MySQL | HTML | CSS | JavaScript | Bootstrap
